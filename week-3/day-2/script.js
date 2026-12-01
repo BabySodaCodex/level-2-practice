@@ -6,27 +6,33 @@
 // A method is a function that lives inside an object.
 // Inside it, "this" means "the object I belong to".
 // Example:
-const exampleTruck = {
-  name: "Taco Rocket",
+const myTruck = {
+  name: "Honey Hive",
   describe: function () {
     return "Welcome to " + this.name + "!";
   },
 };
-console.log("Step 1:", exampleTruck.describe());   // Welcome to Taco Rocket!
+console.log("Step 1:", myTruck.describe());   // Welcome to Honey Hive!
 
 // TODO: Make an object for YOUR truck with a name and a describe() method that uses this.name.
 // TODO: Log the result of calling describe().
-
+const myFoodtruck = {
+  name: "Honey Hive",
+  describe: function () {
+    return "Welcome to " + this.name + "!";
+  }
+};
+console.log("Step 1:", myFoodtruck.describe());
 
 // ---------- Step 2: Compare with an arrow function ----------
 // Example:
-const exampleArrowTruck = {
-  name: "Taco Rocket",
-  describe: () => {
-    return "Welcome to " + this.name + "!";
+const myArrowTruck = {
+  name: "Honey Hive",
+  describe:  () => {
+    return "Welcome to " + myArrowTruck.name + "!";
   },
 };
-console.log("Step 2:", exampleArrowTruck.describe());   // the name is missing!
+console.log("Step 2:", myArrowTruck.describe());   // the name is missing!
 
 // TODO: Add an arrow-function version to YOUR truck and log it.
 // TODO: Write one sentence in a comment: what went wrong with the arrow version?
@@ -36,11 +42,11 @@ console.log("Step 2:", exampleArrowTruck.describe());   // the name is missing!
 // ---------- Step 3: JSON text → JavaScript ----------
 // JSON is text that looks like an object. JSON.parse turns it into a real object.
 // Example:
-const exampleJson = '{"name": "taco", "price": 4.5}';
-const exampleParsed = JSON.parse(exampleJson);
-console.log("Step 3 text:", exampleJson);
-console.log("Step 3 object:", exampleParsed);
-console.log("Step 3 price:", exampleParsed.price);
+const truckJson = '{"name": "taco", "price": 4.5}';
+const truckParsed = JSON.parse(truckJson);
+console.log("Step 3 text:", truckJson);
+console.log("Step 3 object:", truckParsed);
+console.log("Step 3 price:", truckParsed.price);
 
 // TODO: Write a JSON string for one of YOUR menu items. Parse it. Log one property.
 
