@@ -53,8 +53,8 @@ console.log("Step 3 price:", truckParsed.price);
 
 // ---------- Step 4: JavaScript → JSON text ----------
 // Example:
-const exampleBack = JSON.stringify(exampleParsed);
-console.log("Step 4:", exampleBack, typeof exampleBack);   // it's a string again
+const truckBack = JSON.stringify(truckParsed);
+console.log("Step 4:", truckBack, typeof truckBack);   // it's a string again
 
 // TODO: Turn your parsed menu item back into a JSON string and log it with typeof.
 
