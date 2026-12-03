@@ -8,10 +8,10 @@
 
 // First: replace this menu with YOUR truck's menu (keep the same shape).
 const menu = [
-  { name: "Taco", price: 4.5 },
-  { name: "Burrito", price: 9 },
-  { name: "Nachos", price: 6.25 },
-  { name: "Churro", price: 3 },
+  { name: "Pancakes", price: 4.5 },
+  { name: "Eggs", price: 9 },
+  { name: "Bacon", price: 6.25 },
+  { name: "Coffee", price: 3 },
 ];
 
 
@@ -24,7 +24,13 @@ for (let i = 0; i < menu.length; i++) {
 
 // YOUR TURN: log every item's PRICE.
 // Change one thing: .name → .price
+for (let i = 0; i < menu.length; i++) {
+  console.log(menu[i].price);
+}
 
+for (let i = 0; i < menu.length; i++) {
+  console.log(menu[i].name + " costs $" + menu[i].price);
+}
 
 // ---------- Step 2: A sentence for each item ----------
 // EXAMPLE: logs "Taco is on the menu", "Burrito is on the menu"...
