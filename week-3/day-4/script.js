@@ -28,14 +28,15 @@ for (let i = 0; i < menu.length; i++) {
   console.log(menu[i].price);
 }
 
-for (let i = 0; i < menu.length; i++) {
-  console.log(menu[i].name + " costs $" + menu[i].price);
-}
+
 
 // ---------- Step 2: A sentence for each item ----------
 // EXAMPLE: logs "Taco is on the menu", "Burrito is on the menu"...
 for (let i = 0; i < menu.length; i++) {
   console.log(menu[i].name + " is on the menu");
+}
+for (let i = 0; i < menu.length; i++) {
+  console.log(menu[i].name + " costs $" + menu[i].price);
 }
 
 // YOUR TURN: log "Taco costs $4.5", "Burrito costs $9"...
@@ -49,6 +50,8 @@ menuText.textContent = "";
 for (let i = 0; i < menu.length; i++) {
   menuText.textContent = menuText.textContent + menu[i].name + "\n";
 }
+
+
 
 // YOUR TURN: don't copy this one. Change the example above,
 // so each line shows the name AND the price, like "Taco: $4.5".
@@ -66,7 +69,11 @@ console.log("Items:", count);
 
 // YOUR TURN: add up every PRICE into a total. Log it.
 // Change: count → total, and + 1 → + menu[i].price
-
+let total = 0;
+for (let i = 0; i < menu.length; i++) {
+  total = total + menu[i].price;
+}
+console.log("Total:", total);
 
 // ---------- Extra (if you finish early): only SOME items ----------
 // EXAMPLE: logs only the items that cost LESS than $5.
