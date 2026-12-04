@@ -14,14 +14,19 @@ async function loadRecipe() {
   recipeArea.textContent = "";   // clear the old recipe first
 
   // ---------- Step 2 goes here (loading message) ----------
-
+  statusText.textContent = "Loading...";
 
   const response = await fetch(url);
+     if (!response.ok) {
+      statusText.textContent = "No recipe with that number. Try 1 to 50.";
+      return;
+    }
 
   // ---------- Step 3 goes here (no recipe with that number) ----------
 
 
   const recipe = await response.json();
+  statusText.textContent = "";
   console.log(recipe);   // look at ALL the fields in the console, then pick a few
 
   // ---------- Step 1: show a few fields ----------
@@ -34,12 +39,24 @@ async function loadRecipe() {
   title.textContent = recipe.name;
   card.appendChild(title);
 
-  recipeArea.appendChild(card);
+  //recipeArea.appendChild(card);
+
+  const cuisine = document.createElement("p");
+    cuisine.textContent = "Cuisine: " + recipe.cuisine;
+    card.appendChild(cuisine);
 
   // YOUR TURN: add 2 more fields to the card, under the title. For example:
   //   a <p> with the cuisine:           "Cuisine: Italian"
   //   a <p> with the prep time:         "Ready in 20 minutes"   (recipe.prepTimeMinutes)
   // Each one: createElement, textContent, card.appendChild.
+  const time = document.createElement("p");
+    time.textContent = "Ready in " + recipe.prepTimeMinutes + " minutes";
+    card.appendChild(time);
+
+      recipeArea.appendChild(card);
+  } catch (error) {
+    statusText.textContent = "Can't reach the recipe server. Check your internet.";
+  }
 }
 
 button.addEventListener("click", loadRecipe);
