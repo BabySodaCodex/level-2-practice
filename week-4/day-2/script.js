@@ -9,9 +9,9 @@
 
 // First: replace this menu with YOUR truck's menu (keep the same shape).
 const menu = [
-  { name: "Taco", price: 4.5 },
-  { name: "Burrito", price: 9 },
-  { name: "Nachos", price: 6.25 },
+  { name: "Pancakes", price: 5 },
+  { name: "Eggs", price: 5 },
+  { name: "Bacon", price: 6.25 },
 ];
 
 // getElementById finds ONE element by its id. Same job as querySelector("#card-area"),
