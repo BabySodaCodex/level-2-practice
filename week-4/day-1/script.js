@@ -8,10 +8,10 @@
 
 // First: replace this menu with YOUR truck's menu (keep the same shape).
 const menu = [
-  { name: "Taco", price: 4.5 },
-  { name: "Burrito", price: 9 },
-  { name: "Nachos", price: 6.25 },
-  { name: "Churro", price: 3 },
+  { name: "Pancakes", price: 5 },
+  { name: "Eggs", price: 5 },
+  { name: "Bacon", price: 5 },
+  { name: "Coffee", price: 3 },
 ];
 
 
@@ -30,6 +30,10 @@ function logName(item) {
 }
 menu.forEach(logName);
 
+
+
+
+
 // YOUR TURN: log every item's PRICE.
 // Change: logName → logPrice (2 places), and .name → .price
 
@@ -42,6 +46,8 @@ menu.forEach(function (item) {
   console.log(item.name + " is on the menu");
 });
 
+
+
 // YOUR TURN: log "Taco costs $4.5", "Burrito costs $9"...
 // Change: " is on the menu" → " costs $" + item.price
 
@@ -52,8 +58,9 @@ menu.forEach(function (item) {
 const menuText = document.querySelector("#menu-text");
 menuText.textContent = "";
 menu.forEach(function (item) {
-  menuText.textContent = menuText.textContent + item.name + "\n";
+  menuText.textContent = menuText.textContent + item.name + ": $" + item.price +  "\n";
 });
+
 
 // YOUR TURN: don't copy this one. Change the example above,
 // so each line shows the name AND the price, like "Taco: $4.5".

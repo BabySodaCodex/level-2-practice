@@ -8,9 +8,9 @@
 
 // First: replace this menu with YOUR truck's menu (keep the same shape).
 const menu = [
-  { name: "Pancakes", price: 4.5 },
-  { name: "Eggs", price: 9 },
-  { name: "Bacon", price: 6.25 },
+  { name: "Pancakes", price: 5 },
+  { name: "Eggs", price: 5 },
+  { name: "Bacon", price: 5 },
   { name: "Coffee", price: 3 },
 ];
 
@@ -18,15 +18,18 @@ const menu = [
 // ---------- Step 1: Log every price ----------
 // EXAMPLE: log every item's NAME.
 // i is a counter: 0, then 1, then 2... menu[i] is the item at that spot.
-for (let i = 0; i < menu.length; i++) {
-  console.log(menu[i].name);
+//for (let i = 0; i < menu.length; i++) {
+  //console.log(menu[i].name);
+//}
+function logPrice(item) {
+  console.log(item.price);
 }
-
+menu.forEach(logPrice);
 // YOUR TURN: log every item's PRICE.
 // Change one thing: .name → .price
-for (let i = 0; i < menu.length; i++) {
-  console.log(menu[i].price);
-}
+//for (let i = 0; i < menu.length; i++) {
+  //console.log(menu[i].price);
+//}
 
 
 
@@ -35,10 +38,13 @@ for (let i = 0; i < menu.length; i++) {
 for (let i = 0; i < menu.length; i++) {
   console.log(menu[i].name + " is on the menu");
 }
-for (let i = 0; i < menu.length; i++) {
+//for (let i = 0; i < menu.length; i++) {
   console.log(menu[i].name + " costs $" + menu[i].price);
 }
 
+menu.forEach(function (item) {
+  console.log(item.name + " costs $" + item.price);
+});
 // YOUR TURN: log "Taco costs $4.5", "Burrito costs $9"...
 // Change one thing: " is on the menu" → " costs $" + menu[i].price
 
